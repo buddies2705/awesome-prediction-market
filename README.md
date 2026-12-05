@@ -253,6 +253,7 @@ Research tools and platforms for prediction market analysis. These platforms pro
 |----------|-------|------|--------|---------|
 | **Polyquant** | Off-chain | Bot, Research, Data Analysis | 🟢 Live | [polyquant.ai](https://polyquant.ai) |
 | **Poly Alert Hub** | Polygon | Research | 🟢 Live | [polyalerthub.com](https://polyalerthub.com) |
+| **NeuPortal Forecast Ledger** | Off-chain | Research, Forecast Log | 🟢 Live | [neuportal.ai/experiment](https://neuportal.ai/experiment) |
 
 ---
 
