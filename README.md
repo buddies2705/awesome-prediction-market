@@ -166,6 +166,7 @@ Polymarket analytics tools and data analysis platforms for tracking prediction m
 | **Predictfolio** | Polygon | Data Analysis | 🟢 Live | [predictfolio.com](https://predictfolio.com) |
 | **Polyfactual** | Off-chain | Data Analysis | 🟢 Live | [polyfactual.com](https://polyfactual.com) |
 | **Prediedge** | - | Data Analysis | 🟢 Live | [prediedge.com](https://prediedge.com) |
+| **PrognosX** | Polygon (Polymarket) | Data Analysis | 🟢 Live | [prognosx.com](https://prognosx.com/en) |
 | **Nevua** | Polygon | Data Analysis | 🟢 Live | [nevua.markets](https://nevua.markets) |
 | **Polydata** | Polygon | Data Analysis | 🟢 Live | [polydataexplore.org](https://polydataexplore.org) |
 | **Polyburg** | Polygon | Data Analysis | 🟢 Live | [polyburg.com](https://polyburg.com) |
