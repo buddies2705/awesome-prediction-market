@@ -170,6 +170,7 @@ Polymarket analytics tools and data analysis platforms for tracking prediction m
 | **Polydata** | Polygon | Data Analysis | 🟢 Live | [polydataexplore.org](https://polydataexplore.org) |
 | **Polyburg** | Polygon | Data Analysis | 🟢 Live | [polyburg.com](https://polyburg.com) |
 | **Polylayer** | Polygon | Data Analysis | 🟢 Live | [polylayer.xyz](https://polylayer.xyz) |
+| **Dissonance** | Polymarket, Kalshi + 3 more venues | Cross-venue arbitrage signals, Telegram alerts | 🟢 Live | [dissonance.fi](https://dissonance.fi/?utm_source=dir&utm_medium=listing&utm_campaign=blackdec) |
 | **Poly Archive** | Off-chain | Data Analysis | 🟢 Live | [polyarchive.com](https://polyarchive.com) |
 | **Polyquant** | Off-chain | Bot, Research, Data Analysis | 🟢 Live | [polyquant.ai](https://polyquant.ai) |
 | **Polynoob** | Polygon | Data Analysis | 🟢 Live | [polynoob.com](https://polynoob.com/) |
