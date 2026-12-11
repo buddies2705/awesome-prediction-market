@@ -265,6 +265,7 @@ Social platforms and community-focused prediction markets. These platforms combi
 | **Hilomarket** | Ethereum | AMM | Binary | 🟢 Live | [hilomarket.com](https://hilomarket.com/?afc=8e1d562d-52bc-47ba-bda5-f9fe083dd502) |
 | **Firefly** | Multichains | Data Analysis, Social | 🟢 Live | [firefly.market](https://firefly.market) |
 | **Tweem** | Off-chain | Prediction Game | 🟢 Live | [tweem.io](https://tweem.io) |
+| **OmniMarketX** | Off-chain | LMSR (AMM) | Binary, Categorical | 🟢 Live | [omnimarketx.com](https://www.omnimarketx.com/) |
 | **Trendle** | TBD | AMM | Binary, Scalar | 🟡 Waitlist | [trendle.fi](https://trendle.fi/) |
 
 ---
