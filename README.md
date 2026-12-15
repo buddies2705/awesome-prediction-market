@@ -227,6 +227,7 @@ AI-powered assistants specifically designed for prediction market research, anal
 | **Poly Agent** | - | AI Assistant | 🟢 Live | [trypolyagent.com](https://trypolyagent.com) |
 | **Polytale AI** | - | AI Assistant | 🟢 Live | [polytaleai.com](https://polytaleai.com) |
 | **Raven AI** | - | AI Assistant, Meta-analysis | 🟢 Live | [ravenai.io](https://ravenai.io) |
+| **PolyOdds AI** | - | AI Assistant - AI research estimates on Polymarket markets, every call graded publicly (90% directional, 357/395) with open paper-trading log | 🟢 Live | [polyoddsai.com](https://www.polyoddsai.com) |
 
 ---
 
