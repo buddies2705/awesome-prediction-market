@@ -275,6 +275,7 @@ Platforms currently in development or waitlist.
 
 | Platform | Type | Status | Website |
 |----------|------|--------|---------|
+| **PolyProp** | Simulated prediction market challenge | 🟡 Waitlist | [polyprop.app](https://polyprop.app/) |
 | **Kairos** | Trading Terminal | 🟡 Upcoming | [kairos.trade](https://kairos.trade) |
 | **Fireplace** | Trading Terminal | 🟡 Upcoming | [fireplace.gg](https://fireplace.gg) |
 | **Predict Fun** | Trading Terminal | 🟡 Upcoming | [predict.fun](https://predict.fun) |
