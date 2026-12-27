@@ -227,6 +227,7 @@ AI-powered assistants specifically designed for prediction market research, anal
 | **Poly Agent** | - | AI Assistant | 🟢 Live | [trypolyagent.com](https://trypolyagent.com) |
 | **Polytale AI** | - | AI Assistant | 🟢 Live | [polytaleai.com](https://polytaleai.com) |
 | **Raven AI** | - | AI Assistant, Meta-analysis | 🟢 Live | [ravenai.io](https://ravenai.io) |
+| **PolyGap by 999 Solutions** | - | AI Assistant, Odds Analysis | 🟢 Live | [polygap.999solutions.fr](https://polygap.999solutions.fr/) |
 
 ---
 
